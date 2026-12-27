@@ -87,4 +87,3 @@ The idea of describing mistakes as faulty procedures comes from Brown and Burton
 
 Font: Andika by SIL International, SIL Open Font License (`andika-LICENSE.txt`).
 
-Built with help from Claude (Anthropic) for planning, code and writing.
