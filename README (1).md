@@ -86,4 +86,3 @@ Tests (Node.js 18 or newer): `npm test`
 The idea of describing mistakes as faulty procedures comes from Brown and Burton, [Diagnostic Models for Procedural Bugs in Basic Mathematical Skills](https://doi.org/10.1207/s15516709cog0202_4) (1978). WhyWrong adds questions chosen by the AI, a visible prediction test, and class-level learning in one browser tool.
 
 Font: Andika by SIL International, SIL Open Font License (`andika-LICENSE.txt`).
-
