@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhyWrong: finds the rule behind a child's wrong answers</title>
+<meta name="description" content="WhyWrong works out the wrong rule behind a child's wrong answers and predicts the next mistake.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="err" class="err" hidden></div>
+<header>
+  <p class="brand">WhyWrong</p>
+  <h1>A red cross says an answer is wrong. WhyWrong finds out why.</h1>
+  <p class="sub">Many children who get sums wrong are not guessing. They follow a wrong rule, the same way every time. WhyWrong finds the rule, then predicts the next wrong answer.</p>
+  <div class="bar">
+    <div class="tabs" id="modes" role="group" aria-label="Who to check"><button type="button" data-m="one" aria-pressed="true">One child</button><button type="button" data-m="class" aria-pressed="false">Whole class</button></div>
+    <label>Topic <select id="topic"></select></label>
+    <label id="whoBox">Child <select id="who"></select></label>
+    <button type="button" id="restart" class="btn ghost">Start again</button>
+  </div>
+</header>
+<main>
+  <section id="one" class="two">
+    <div class="book">
+      <div id="done"></div>
+      <form id="ask" autocomplete="off"></form>
+    </div>
+    <div class="side" aria-live="polite">
+      <div id="result"></div>
+      <div class="card">
+        <h2>What the AI believes</h2>
+        <p class="note" id="beliefNote"></p>
+        <div id="beliefs"></div>
+      </div>
+    </div>
+  </section>
+  <section id="class" hidden>
+    <div class="card">
+      <div class="head"><div><h2>Class worksheet</h2><p class="note">Every child answers these 8 questions. Type the answers below, or copy them from a spreadsheet and paste into the first cell (name first, then 8 answers). Leave a cell empty if there is no answer.</p></div>
+      <div class="acts"><button type="button" class="btn" id="diagnose">Find the reasons</button><button type="button" class="btn ghost" id="sample">Load example class</button><button type="button" class="btn ghost" id="clear">Clear</button></div></div>
+      <div id="groups" aria-live="polite"></div>
+      <div class="scroll"><table id="sheet"></table></div>
+      <button type="button" class="btn ghost" id="addRow">Add a child</button>
+    </div>
+  </section>
+</main>
+<footer>A prototype to support a teacher's judgement, not to replace it. The example children are simulated. Everything runs in your browser and nothing is uploaded.</footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
